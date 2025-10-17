@@ -1,0 +1,74 @@
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url('/music-legends-master/assets/background.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.main_content {
+    margin: auto auto 0;
+    padding: 24px 24px 228px;
+    width: 100%;
+    max-width: 1440px;
+    
+    display: flex;
+    flex-direction: column;
+}
+
+@media(max-width: 1080px) {
+    .main_content {
+        padding: 24px 24px 150px;
+    }
+}
+
+.main_content .logo {
+    width: 250px;
+    height: auto;
+}
+
+.main_content strong {
+    font-size: 1.5rem;
+    line-break: 1.75rem;
+    font-weight: 500;
+
+    text-transform: uppercase;
+
+    margin: 24px 0 32px;
+}
+
+.main_content .control {
+    display: flex;
+    align-items: center;
+    column-gap: 18px;
+}
+
+.control button {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--tertiary);
+}
+
+.control button:disabled {
+    background: var(--primary);
+}
+
+.control button svg path {
+    fill: #000;
+    margin: auto;
+
+    width: 5px;
+    height: auto;
+}
+
+.control span {
+    font-size: 1.5rem;
+    line-height: 1.75rem;
+    font-weight: regular;
+}
